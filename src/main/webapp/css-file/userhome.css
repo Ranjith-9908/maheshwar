@@ -1,0 +1,145 @@
+/* General */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f8f9fa;
+    color: #333;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #007bff;
+    color: white;
+    padding: 15px 30px;
+}
+
+.header .logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.header .welcome {
+    font-size: 1rem;
+}
+
+.header .nav-links a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.header .nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Search Bar Container */
+.search-bar {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+    width: 100%;
+}
+
+/* Form should use flex */
+.search-form {
+    display: flex;
+    align-items: center;
+    width: 80%;   /* Adjust width (80% of screen) */
+    max-width: 800px; /* Limit width for big screens */
+}
+
+/* Input */
+.search-form input {
+    flex: 1;   /* take remaining space */
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 25px 0 0 25px;
+    outline: none;
+    font-size: 1rem;
+}
+
+/* Button */
+.search-form button {
+    padding: 0 20px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 0 25px 25px 0;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;   /* keeps icon vertically centered */
+    justify-content: center;
+}
+
+.search-form button:hover {
+    background: #0056b3;
+}
+
+
+/* Main Container */
+.main-container {
+    padding: 30px;
+}
+
+.main-container h3 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+/* Category Grid */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 per row */
+    gap: 20px;
+}
+
+/* Category Card */
+.category-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.category-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.category-card span {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+    .search-bar input {
+        width: 70%;
+    }
+}
